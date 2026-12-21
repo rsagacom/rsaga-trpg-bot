@@ -3,6 +3,7 @@ name = "voicebot-rs"
 version = "1.0.0"
 edition = "2021"
 description = "Rust rewrite of rsaga-trpg-voicebot (FastAPI app.py + config.py + step_clients.py)"
+license-file = "../LICENSE"
 
 [dependencies]
 axum = { version = "0.8", features = ["multipart"] }

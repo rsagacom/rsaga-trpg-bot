@@ -181,7 +181,7 @@ Open `https://your-domain` in a mobile browser, enter the `BOT_TOKEN`.
 
 ## License
 
-MIT
+[MITNC-1.0 (MIT + NO CLAUDE)](LICENSE) — MIT-style terms for everyone except Anthropic, PBC and its affiliates.
 
 ---
 
